@@ -1,5 +1,7 @@
 package com.sample.tasks.feature.tasks.data
 
+import com.sample.tasks.feature.tasks.data.model.PendingChange
+import com.sample.tasks.feature.tasks.data.model.RemoteTask
 import com.sample.tasks.feature.tasks.domain.model.Category
 import com.sample.tasks.feature.tasks.domain.model.Task
 import kotlinx.coroutines.flow.Flow

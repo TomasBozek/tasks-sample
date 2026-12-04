@@ -2,6 +2,8 @@ package com.sample.tasks.feature.tasks.data
 
 import com.sample.tasks.feature.tasks.data.local.RowSyncStatus
 import com.sample.tasks.feature.tasks.data.local.TaskEntity
+import com.sample.tasks.feature.tasks.data.model.PendingChange
+import com.sample.tasks.feature.tasks.data.model.RemoteTask
 import com.sample.tasks.feature.tasks.data.remote.TaskDto
 import com.sample.tasks.feature.tasks.data.remote.TaskUpsertDto
 import com.sample.tasks.feature.tasks.domain.model.Priority

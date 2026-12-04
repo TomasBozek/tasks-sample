@@ -1,7 +1,7 @@
 package com.sample.tasks.feature.tasks.data.remote
 
-import com.sample.tasks.feature.tasks.data.DeleteResult
-import com.sample.tasks.feature.tasks.data.UpsertResult
+import com.sample.tasks.feature.tasks.data.model.DeleteResult
+import com.sample.tasks.feature.tasks.data.model.UpsertResult
 import com.sample.tasks.feature.tasks.testTask
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.json.Json

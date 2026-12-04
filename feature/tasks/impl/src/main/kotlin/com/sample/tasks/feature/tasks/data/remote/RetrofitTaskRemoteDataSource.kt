@@ -1,10 +1,10 @@
 package com.sample.tasks.feature.tasks.data.remote
 
 import com.sample.tasks.core.network.safeApiCall
-import com.sample.tasks.feature.tasks.data.DeleteResult
-import com.sample.tasks.feature.tasks.data.RemoteTask
 import com.sample.tasks.feature.tasks.data.TaskRemoteDataSource
-import com.sample.tasks.feature.tasks.data.UpsertResult
+import com.sample.tasks.feature.tasks.data.model.DeleteResult
+import com.sample.tasks.feature.tasks.data.model.RemoteTask
+import com.sample.tasks.feature.tasks.data.model.UpsertResult
 import com.sample.tasks.feature.tasks.data.toDomain
 import com.sample.tasks.feature.tasks.data.toRemoteTask
 import com.sample.tasks.feature.tasks.data.toUpsertDto

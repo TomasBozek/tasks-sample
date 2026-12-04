@@ -4,7 +4,7 @@ import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.Preferences
 import com.sample.tasks.core.testing.FakeDispatcherProvider
-import com.sample.tasks.feature.auth.data.StoredSession
+import com.sample.tasks.feature.auth.data.model.StoredSession
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.TestScope

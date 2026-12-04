@@ -10,6 +10,9 @@ import com.sample.tasks.core.domain.error.ServerErrorException
 import com.sample.tasks.core.domain.error.UnauthorizedException
 import com.sample.tasks.core.domain.result.DataResult
 import com.sample.tasks.core.domain.result.resultOf
+import com.sample.tasks.feature.tasks.data.model.DeleteResult
+import com.sample.tasks.feature.tasks.data.model.PendingChange
+import com.sample.tasks.feature.tasks.data.model.UpsertResult
 import com.sample.tasks.feature.tasks.domain.TaskRepository
 import com.sample.tasks.feature.tasks.domain.TaskSyncScheduler
 import com.sample.tasks.feature.tasks.domain.model.Category

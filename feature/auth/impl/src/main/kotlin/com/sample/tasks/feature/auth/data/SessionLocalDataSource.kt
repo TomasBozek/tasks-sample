@@ -1,5 +1,6 @@
 package com.sample.tasks.feature.auth.data
 
+import com.sample.tasks.feature.auth.data.model.StoredSession
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.SharedFlow
 

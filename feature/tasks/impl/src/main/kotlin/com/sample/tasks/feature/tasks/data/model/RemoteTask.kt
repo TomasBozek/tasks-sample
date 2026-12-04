@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.tasks.data
+package com.sample.tasks.feature.tasks.data.model
 
 import com.sample.tasks.feature.tasks.domain.model.Task
 

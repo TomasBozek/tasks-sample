@@ -3,7 +3,7 @@ package com.sample.tasks.feature.tasks.data.local
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.sample.tasks.feature.tasks.data.RemoteTask
+import com.sample.tasks.feature.tasks.data.model.RemoteTask
 import com.sample.tasks.feature.tasks.data.toEntity
 import com.sample.tasks.feature.tasks.data.toSyncedEntity
 import com.sample.tasks.feature.tasks.testCategory

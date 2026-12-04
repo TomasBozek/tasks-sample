@@ -2,9 +2,9 @@ package com.sample.tasks.feature.tasks.data.local
 
 import android.database.sqlite.SQLiteException
 import com.sample.tasks.core.domain.error.InternalErrorException
-import com.sample.tasks.feature.tasks.data.PendingChange
-import com.sample.tasks.feature.tasks.data.RemoteTask
 import com.sample.tasks.feature.tasks.data.TaskLocalDataSource
+import com.sample.tasks.feature.tasks.data.model.PendingChange
+import com.sample.tasks.feature.tasks.data.model.RemoteTask
 import com.sample.tasks.feature.tasks.data.toDomain
 import com.sample.tasks.feature.tasks.data.toEntity
 import com.sample.tasks.feature.tasks.data.toPendingChange
