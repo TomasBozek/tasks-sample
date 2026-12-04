@@ -5,11 +5,11 @@ import com.sample.tasks.core.domain.dispatcher.DispatcherProvider
 import com.sample.tasks.core.domain.result.DataResult
 import com.sample.tasks.core.presentation.error.toUiText
 import com.sample.tasks.core.presentation.mvi.MviViewModel
-import com.sample.tasks.feature.tasks.domain.FilterTasksUseCase
-import com.sample.tasks.feature.tasks.domain.SetTaskCompletedUseCase
-import com.sample.tasks.feature.tasks.domain.TaskFilter
 import com.sample.tasks.feature.tasks.domain.TaskRepository
-import com.sample.tasks.feature.tasks.domain.TaskSort
+import com.sample.tasks.feature.tasks.domain.model.TaskFilter
+import com.sample.tasks.feature.tasks.domain.model.TaskSort
+import com.sample.tasks.feature.tasks.domain.usecase.FilterTasksUseCase
+import com.sample.tasks.feature.tasks.domain.usecase.SetTaskCompletedUseCase
 import com.sample.tasks.feature.tasks.presentation.component.toItems
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow

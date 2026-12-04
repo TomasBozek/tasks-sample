@@ -1,10 +1,10 @@
 package com.sample.tasks.feature.tasks
 
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.CategoryColor
-import com.sample.tasks.feature.tasks.domain.Priority
-import com.sample.tasks.feature.tasks.domain.Task
-import com.sample.tasks.feature.tasks.domain.TaskSyncStatus
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.CategoryColor
+import com.sample.tasks.feature.tasks.domain.model.Priority
+import com.sample.tasks.feature.tasks.domain.model.Task
+import com.sample.tasks.feature.tasks.domain.model.TaskSyncStatus
 import java.time.Clock
 import java.time.Instant
 import java.time.LocalDate

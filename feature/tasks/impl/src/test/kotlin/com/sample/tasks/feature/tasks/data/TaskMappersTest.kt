@@ -2,8 +2,8 @@ package com.sample.tasks.feature.tasks.data
 
 import com.sample.tasks.feature.tasks.data.local.RowSyncStatus
 import com.sample.tasks.feature.tasks.data.remote.TaskDto
-import com.sample.tasks.feature.tasks.domain.Priority
-import com.sample.tasks.feature.tasks.domain.TaskSyncStatus
+import com.sample.tasks.feature.tasks.domain.model.Priority
+import com.sample.tasks.feature.tasks.domain.model.TaskSyncStatus
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

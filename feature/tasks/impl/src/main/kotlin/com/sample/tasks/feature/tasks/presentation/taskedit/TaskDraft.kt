@@ -1,6 +1,6 @@
 package com.sample.tasks.feature.tasks.presentation.taskedit
 
-import com.sample.tasks.feature.tasks.domain.Priority
+import com.sample.tasks.feature.tasks.domain.model.Priority
 import java.time.LocalDate
 
 data class TaskDraft(

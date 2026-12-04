@@ -1,6 +1,6 @@
 package com.sample.tasks.feature.tasks.presentation.categorydetail
 
-import com.sample.tasks.feature.tasks.domain.Category
+import com.sample.tasks.feature.tasks.domain.model.Category
 import com.sample.tasks.feature.tasks.presentation.component.TaskItem
 
 data class CategoryDetailState(

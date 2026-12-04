@@ -1,9 +1,10 @@
-package com.sample.tasks.feature.tasks.domain
+package com.sample.tasks.feature.tasks.domain.usecase
 
 import com.sample.tasks.core.domain.analytics.Analytics
 import com.sample.tasks.core.domain.analytics.AnalyticsEvent
 import com.sample.tasks.core.domain.error.NotFoundException
 import com.sample.tasks.core.domain.result.DataResult
+import com.sample.tasks.feature.tasks.domain.TaskRepository
 
 class SetTaskCompletedUseCase(private val taskRepository: TaskRepository, private val analytics: Analytics) {
 

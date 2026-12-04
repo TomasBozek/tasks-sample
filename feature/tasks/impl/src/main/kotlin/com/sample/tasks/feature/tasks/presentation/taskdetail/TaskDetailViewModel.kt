@@ -4,8 +4,8 @@ import androidx.lifecycle.viewModelScope
 import com.sample.tasks.core.domain.result.DataResult
 import com.sample.tasks.core.presentation.error.toUiText
 import com.sample.tasks.core.presentation.mvi.MviViewModel
-import com.sample.tasks.feature.tasks.domain.SetTaskCompletedUseCase
 import com.sample.tasks.feature.tasks.domain.TaskRepository
+import com.sample.tasks.feature.tasks.domain.usecase.SetTaskCompletedUseCase
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine

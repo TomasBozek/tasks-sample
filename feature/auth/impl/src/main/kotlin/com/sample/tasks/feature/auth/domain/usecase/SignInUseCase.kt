@@ -1,8 +1,9 @@
-package com.sample.tasks.feature.auth.domain
+package com.sample.tasks.feature.auth.domain.usecase
 
 import com.sample.tasks.core.domain.analytics.Analytics
 import com.sample.tasks.core.domain.analytics.AnalyticsEvent
 import com.sample.tasks.core.domain.result.DataResult
+import com.sample.tasks.feature.auth.domain.AuthRepository
 
 class SignInUseCase(private val authRepository: AuthRepository, private val analytics: Analytics) {
 

@@ -2,8 +2,8 @@ package com.sample.tasks.feature.tasks.data
 
 import com.sample.tasks.core.domain.error.BadRequestException
 import com.sample.tasks.core.domain.error.DomainException
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.Task
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.Task
 
 class FakeTaskRemoteDataSource : TaskRemoteDataSource {
 

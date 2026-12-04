@@ -19,7 +19,7 @@ import com.sample.tasks.feature.settings.data.local.StoredSettings
 import com.sample.tasks.feature.settings.data.remote.RemoteConfigApi
 import com.sample.tasks.feature.settings.data.remote.RetrofitRemoteConfigRemoteDataSource
 import com.sample.tasks.feature.settings.domain.LanguageRepository
-import com.sample.tasks.feature.settings.domain.SignOutUseCase
+import com.sample.tasks.feature.settings.domain.usecase.SignOutUseCase
 import com.sample.tasks.feature.settings.presentation.about.AboutViewModel
 import com.sample.tasks.feature.settings.presentation.about.aboutEntry
 import com.sample.tasks.feature.settings.presentation.appearance.AppearanceViewModel

@@ -3,7 +3,7 @@ package com.sample.tasks.feature.tasks.data.local
 import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.PrimaryKey
-import com.sample.tasks.feature.tasks.domain.Priority
+import com.sample.tasks.feature.tasks.domain.model.Priority
 import java.time.Instant
 import java.time.LocalDate
 

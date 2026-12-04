@@ -28,7 +28,7 @@ import com.sample.tasks.core.presentation.theme.AppTheme
 import com.sample.tasks.core.presentation.theme.ContentWidth
 import com.sample.tasks.core.presentation.theme.Spacing
 import com.sample.tasks.feature.example.R
-import com.sample.tasks.feature.example.domain.ExampleItem
+import com.sample.tasks.feature.example.domain.model.ExampleItem
 
 @Composable
 fun ExampleScreen(state: ExampleState, onIntent: (ExampleIntent) -> Unit) {

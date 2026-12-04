@@ -1,7 +1,7 @@
 package com.sample.tasks.feature.tasks.presentation.taskdetail
 
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.Task
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.Task
 
 data class TaskDetailState(
     val content: TaskDetailContent = TaskDetailContent.Loading,

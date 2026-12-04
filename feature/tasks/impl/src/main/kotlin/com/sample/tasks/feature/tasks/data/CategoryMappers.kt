@@ -2,8 +2,8 @@ package com.sample.tasks.feature.tasks.data
 
 import com.sample.tasks.feature.tasks.data.local.CategoryEntity
 import com.sample.tasks.feature.tasks.data.remote.CategoryDto
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.CategoryColor
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.CategoryColor
 
 fun CategoryDto.toDomain(): Category = Category(
     id = id,

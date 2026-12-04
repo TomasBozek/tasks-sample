@@ -5,7 +5,7 @@ import com.sample.tasks.core.domain.result.DataResult
 import com.sample.tasks.core.presentation.error.toUiText
 import com.sample.tasks.core.presentation.mvi.MviViewModel
 import com.sample.tasks.feature.auth.api.SessionRepository
-import com.sample.tasks.feature.settings.domain.SignOutUseCase
+import com.sample.tasks.feature.settings.domain.usecase.SignOutUseCase
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine

@@ -1,4 +1,6 @@
-package com.sample.tasks.feature.auth.domain
+package com.sample.tasks.feature.auth.domain.usecase
+
+import com.sample.tasks.feature.auth.domain.model.SignInValidation
 
 class ValidateSignInUseCase {
 

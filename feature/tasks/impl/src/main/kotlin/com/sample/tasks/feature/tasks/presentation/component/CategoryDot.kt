@@ -12,7 +12,7 @@ import androidx.compose.ui.unit.Dp
 import com.sample.tasks.core.presentation.theme.AccentColor
 import com.sample.tasks.core.presentation.theme.AppTheme
 import com.sample.tasks.core.presentation.theme.DotSize
-import com.sample.tasks.feature.tasks.domain.CategoryColor
+import com.sample.tasks.feature.tasks.domain.model.CategoryColor
 
 @Composable
 fun CategoryDot(color: CategoryColor, modifier: Modifier = Modifier, size: Dp = DotSize.small) {

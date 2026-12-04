@@ -13,12 +13,12 @@ import com.sample.tasks.core.presentation.mvi.MviViewModel
 import com.sample.tasks.core.presentation.text.UiText
 import com.sample.tasks.feature.settings.api.RemoteConfigRepository
 import com.sample.tasks.feature.tasks.R
-import com.sample.tasks.feature.tasks.domain.Priority
-import com.sample.tasks.feature.tasks.domain.SaveTaskUseCase
-import com.sample.tasks.feature.tasks.domain.Task
 import com.sample.tasks.feature.tasks.domain.TaskRepository
-import com.sample.tasks.feature.tasks.domain.TitleError
-import com.sample.tasks.feature.tasks.domain.ValidateTaskTitleUseCase
+import com.sample.tasks.feature.tasks.domain.model.Priority
+import com.sample.tasks.feature.tasks.domain.model.Task
+import com.sample.tasks.feature.tasks.domain.model.TitleError
+import com.sample.tasks.feature.tasks.domain.usecase.SaveTaskUseCase
+import com.sample.tasks.feature.tasks.domain.usecase.ValidateTaskTitleUseCase
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine

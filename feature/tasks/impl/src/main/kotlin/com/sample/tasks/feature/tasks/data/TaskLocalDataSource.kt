@@ -1,7 +1,7 @@
 package com.sample.tasks.feature.tasks.data
 
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.Task
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.Task
 import kotlinx.coroutines.flow.Flow
 
 interface TaskLocalDataSource {

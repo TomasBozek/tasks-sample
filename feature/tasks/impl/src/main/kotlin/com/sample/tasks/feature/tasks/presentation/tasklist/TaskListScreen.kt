@@ -48,9 +48,9 @@ import com.sample.tasks.core.presentation.theme.AppTheme
 import com.sample.tasks.core.presentation.theme.ContentWidth
 import com.sample.tasks.core.presentation.theme.Spacing
 import com.sample.tasks.feature.tasks.R
-import com.sample.tasks.feature.tasks.domain.Priority
-import com.sample.tasks.feature.tasks.domain.Task
-import com.sample.tasks.feature.tasks.domain.TaskSort
+import com.sample.tasks.feature.tasks.domain.model.Priority
+import com.sample.tasks.feature.tasks.domain.model.Task
+import com.sample.tasks.feature.tasks.domain.model.TaskSort
 import com.sample.tasks.feature.tasks.presentation.component.TaskItem
 import com.sample.tasks.feature.tasks.presentation.component.TaskListItem
 import com.sample.tasks.feature.tasks.presentation.component.labelRes

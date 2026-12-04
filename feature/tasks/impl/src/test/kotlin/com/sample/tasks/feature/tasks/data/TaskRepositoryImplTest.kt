@@ -8,9 +8,9 @@ import com.sample.tasks.core.domain.error.NoConnectionException
 import com.sample.tasks.core.domain.result.DataResult
 import com.sample.tasks.feature.tasks.data.local.RoomTaskLocalDataSource
 import com.sample.tasks.feature.tasks.data.local.TasksDatabase
-import com.sample.tasks.feature.tasks.domain.SyncState
 import com.sample.tasks.feature.tasks.domain.TaskSyncScheduler
-import com.sample.tasks.feature.tasks.domain.TaskSyncStatus
+import com.sample.tasks.feature.tasks.domain.model.SyncState
+import com.sample.tasks.feature.tasks.domain.model.TaskSyncStatus
 import com.sample.tasks.feature.tasks.testCategory
 import com.sample.tasks.feature.tasks.testClock
 import com.sample.tasks.feature.tasks.testTask

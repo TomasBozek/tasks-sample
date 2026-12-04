@@ -1,7 +1,7 @@
 package com.sample.tasks.feature.tasks.presentation.component
 
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.Task
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.Task
 import java.time.LocalDate
 
 data class TaskItem(val task: Task, val category: Category?, val isOverdue: Boolean)

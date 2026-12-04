@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.settings.domain
+package com.sample.tasks.feature.settings.domain.model
 
 enum class AppLanguage(val tag: String) {
     SYSTEM(tag = ""),

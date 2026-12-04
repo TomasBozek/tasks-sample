@@ -1,8 +1,8 @@
 package com.sample.tasks.feature.tasks.presentation.tasklist
 
-import com.sample.tasks.feature.tasks.domain.Priority
-import com.sample.tasks.feature.tasks.domain.StatusFilter
-import com.sample.tasks.feature.tasks.domain.TaskSort
+import com.sample.tasks.feature.tasks.domain.model.Priority
+import com.sample.tasks.feature.tasks.domain.model.StatusFilter
+import com.sample.tasks.feature.tasks.domain.model.TaskSort
 
 sealed interface TaskListIntent {
     data class TaskClicked(val taskId: String) : TaskListIntent

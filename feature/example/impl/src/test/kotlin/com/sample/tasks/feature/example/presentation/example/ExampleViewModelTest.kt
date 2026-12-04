@@ -7,7 +7,7 @@ import com.sample.tasks.core.presentation.text.UiText
 import com.sample.tasks.core.testing.MainDispatcherRule
 import com.sample.tasks.feature.example.FakeExampleRepository
 import com.sample.tasks.feature.example.R
-import com.sample.tasks.feature.example.domain.ExampleItem
+import com.sample.tasks.feature.example.domain.model.ExampleItem
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.advanceUntilIdle
 import kotlinx.coroutines.test.runTest

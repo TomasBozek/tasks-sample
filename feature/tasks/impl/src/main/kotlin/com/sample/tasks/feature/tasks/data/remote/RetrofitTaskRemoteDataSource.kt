@@ -8,8 +8,8 @@ import com.sample.tasks.feature.tasks.data.UpsertResult
 import com.sample.tasks.feature.tasks.data.toDomain
 import com.sample.tasks.feature.tasks.data.toRemoteTask
 import com.sample.tasks.feature.tasks.data.toUpsertDto
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.Task
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.Task
 import kotlinx.serialization.json.Json
 import retrofit2.HttpException
 import retrofit2.Response

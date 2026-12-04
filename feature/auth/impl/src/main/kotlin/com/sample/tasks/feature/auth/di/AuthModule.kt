@@ -23,8 +23,8 @@ import com.sample.tasks.feature.auth.data.local.TokenCipher
 import com.sample.tasks.feature.auth.data.remote.AuthApi
 import com.sample.tasks.feature.auth.data.remote.RetrofitAuthRemoteDataSource
 import com.sample.tasks.feature.auth.domain.AuthRepository
-import com.sample.tasks.feature.auth.domain.SignInUseCase
-import com.sample.tasks.feature.auth.domain.ValidateSignInUseCase
+import com.sample.tasks.feature.auth.domain.usecase.SignInUseCase
+import com.sample.tasks.feature.auth.domain.usecase.ValidateSignInUseCase
 import com.sample.tasks.feature.auth.presentation.onboarding.OnboardingViewModel
 import com.sample.tasks.feature.auth.presentation.onboarding.onboardingEntry
 import com.sample.tasks.feature.auth.presentation.signin.SignInViewModel

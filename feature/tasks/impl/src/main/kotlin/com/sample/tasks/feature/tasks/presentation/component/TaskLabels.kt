@@ -2,10 +2,10 @@ package com.sample.tasks.feature.tasks.presentation.component
 
 import androidx.annotation.StringRes
 import com.sample.tasks.feature.tasks.R
-import com.sample.tasks.feature.tasks.domain.Priority
-import com.sample.tasks.feature.tasks.domain.StatusFilter
-import com.sample.tasks.feature.tasks.domain.TaskSort
-import com.sample.tasks.feature.tasks.domain.TaskSyncStatus
+import com.sample.tasks.feature.tasks.domain.model.Priority
+import com.sample.tasks.feature.tasks.domain.model.StatusFilter
+import com.sample.tasks.feature.tasks.domain.model.TaskSort
+import com.sample.tasks.feature.tasks.domain.model.TaskSyncStatus
 
 @StringRes
 fun Priority.labelRes(): Int = when (this) {

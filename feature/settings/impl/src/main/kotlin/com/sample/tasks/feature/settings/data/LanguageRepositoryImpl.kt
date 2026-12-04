@@ -2,8 +2,8 @@ package com.sample.tasks.feature.settings.data
 
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
-import com.sample.tasks.feature.settings.domain.AppLanguage
 import com.sample.tasks.feature.settings.domain.LanguageRepository
+import com.sample.tasks.feature.settings.domain.model.AppLanguage
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.onStart

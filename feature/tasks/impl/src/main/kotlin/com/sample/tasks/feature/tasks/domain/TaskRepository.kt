@@ -1,6 +1,9 @@
 package com.sample.tasks.feature.tasks.domain
 
 import com.sample.tasks.core.domain.result.DataResult
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.SyncState
+import com.sample.tasks.feature.tasks.domain.model.Task
 import kotlinx.coroutines.flow.Flow
 
 interface TaskRepository {

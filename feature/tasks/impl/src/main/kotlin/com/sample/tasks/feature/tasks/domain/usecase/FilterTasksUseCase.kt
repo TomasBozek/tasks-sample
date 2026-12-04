@@ -1,5 +1,9 @@
-package com.sample.tasks.feature.tasks.domain
+package com.sample.tasks.feature.tasks.domain.usecase
 
+import com.sample.tasks.feature.tasks.domain.model.StatusFilter
+import com.sample.tasks.feature.tasks.domain.model.Task
+import com.sample.tasks.feature.tasks.domain.model.TaskFilter
+import com.sample.tasks.feature.tasks.domain.model.TaskSort
 import java.text.Collator
 import java.time.LocalDate
 

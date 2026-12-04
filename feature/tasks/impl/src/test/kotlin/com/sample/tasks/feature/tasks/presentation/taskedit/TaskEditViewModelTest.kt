@@ -14,8 +14,8 @@ import com.sample.tasks.feature.settings.api.RemoteConfig
 import com.sample.tasks.feature.settings.api.RemoteConfigRepository
 import com.sample.tasks.feature.tasks.FakeTaskRepository
 import com.sample.tasks.feature.tasks.R
-import com.sample.tasks.feature.tasks.domain.SaveTaskUseCase
-import com.sample.tasks.feature.tasks.domain.ValidateTaskTitleUseCase
+import com.sample.tasks.feature.tasks.domain.usecase.SaveTaskUseCase
+import com.sample.tasks.feature.tasks.domain.usecase.ValidateTaskTitleUseCase
 import com.sample.tasks.feature.tasks.testClock
 import com.sample.tasks.feature.tasks.testTask
 import kotlinx.coroutines.ExperimentalCoroutinesApi

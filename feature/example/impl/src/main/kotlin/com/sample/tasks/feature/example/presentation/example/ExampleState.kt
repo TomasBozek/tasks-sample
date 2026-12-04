@@ -1,7 +1,7 @@
 package com.sample.tasks.feature.example.presentation.example
 
 import com.sample.tasks.core.presentation.text.UiText
-import com.sample.tasks.feature.example.domain.ExampleItem
+import com.sample.tasks.feature.example.domain.model.ExampleItem
 
 data class ExampleState(val content: ExampleContent = ExampleContent.Loading)
 

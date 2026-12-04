@@ -7,10 +7,10 @@ import com.sample.tasks.core.domain.error.NoConnectionException
 import com.sample.tasks.core.domain.result.DataResult
 import com.sample.tasks.core.presentation.error.toUiText
 import com.sample.tasks.core.presentation.mvi.MviViewModel
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.SyncState
-import com.sample.tasks.feature.tasks.domain.Task
 import com.sample.tasks.feature.tasks.domain.TaskRepository
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.SyncState
+import com.sample.tasks.feature.tasks.domain.model.Task
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine

@@ -12,8 +12,8 @@ import com.sample.tasks.core.testing.MainDispatcherRule
 import com.sample.tasks.feature.auth.R
 import com.sample.tasks.feature.auth.api.Session
 import com.sample.tasks.feature.auth.domain.AuthRepository
-import com.sample.tasks.feature.auth.domain.SignInUseCase
-import com.sample.tasks.feature.auth.domain.ValidateSignInUseCase
+import com.sample.tasks.feature.auth.domain.usecase.SignInUseCase
+import com.sample.tasks.feature.auth.domain.usecase.ValidateSignInUseCase
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow

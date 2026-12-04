@@ -1,4 +1,6 @@
-package com.sample.tasks.feature.tasks.domain
+package com.sample.tasks.feature.tasks.domain.usecase
+
+import com.sample.tasks.feature.tasks.domain.model.TitleError
 
 class ValidateTaskTitleUseCase {
 

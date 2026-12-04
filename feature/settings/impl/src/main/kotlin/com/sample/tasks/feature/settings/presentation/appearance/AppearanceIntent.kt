@@ -1,7 +1,7 @@
 package com.sample.tasks.feature.settings.presentation.appearance
 
 import com.sample.tasks.feature.settings.api.ThemeMode
-import com.sample.tasks.feature.settings.domain.AppLanguage
+import com.sample.tasks.feature.settings.domain.model.AppLanguage
 
 sealed interface AppearanceIntent {
     data class ThemeModeSelected(val themeMode: ThemeMode) : AppearanceIntent

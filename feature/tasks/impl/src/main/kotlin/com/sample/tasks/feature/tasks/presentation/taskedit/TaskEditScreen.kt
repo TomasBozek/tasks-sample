@@ -46,7 +46,7 @@ import com.sample.tasks.core.presentation.theme.AppTheme
 import com.sample.tasks.core.presentation.theme.ContentWidth
 import com.sample.tasks.core.presentation.theme.Spacing
 import com.sample.tasks.feature.tasks.R
-import com.sample.tasks.feature.tasks.domain.Priority
+import com.sample.tasks.feature.tasks.domain.model.Priority
 import com.sample.tasks.feature.tasks.presentation.component.CategoryLabel
 import com.sample.tasks.feature.tasks.presentation.component.formattedDate
 import com.sample.tasks.feature.tasks.presentation.component.labelRes

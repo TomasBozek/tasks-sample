@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.settings.domain
+package com.sample.tasks.feature.settings.domain.usecase
 
 import com.sample.tasks.core.domain.analytics.Analytics
 import com.sample.tasks.core.domain.analytics.AnalyticsEvent

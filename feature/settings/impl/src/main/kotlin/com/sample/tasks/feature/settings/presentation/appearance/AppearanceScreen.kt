@@ -24,7 +24,7 @@ import com.sample.tasks.core.presentation.theme.AppTheme
 import com.sample.tasks.core.presentation.theme.ContentWidth
 import com.sample.tasks.feature.settings.R
 import com.sample.tasks.feature.settings.api.ThemeMode
-import com.sample.tasks.feature.settings.domain.AppLanguage
+import com.sample.tasks.feature.settings.domain.model.AppLanguage
 
 @Composable
 fun AppearanceScreen(state: AppearanceState, onIntent: (AppearanceIntent) -> Unit) {

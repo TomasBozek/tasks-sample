@@ -34,8 +34,8 @@ import com.sample.tasks.core.presentation.theme.ContentWidth
 import com.sample.tasks.core.presentation.theme.DotSize
 import com.sample.tasks.core.presentation.theme.Spacing
 import com.sample.tasks.feature.tasks.R
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.CategoryColor
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.CategoryColor
 import com.sample.tasks.feature.tasks.presentation.component.CategoryDot
 import com.sample.tasks.feature.tasks.presentation.component.TaskListItem
 import com.sample.tasks.core.presentation.R as CoreR

@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.auth.domain
+package com.sample.tasks.feature.auth.domain.usecase
 
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.tasks.domain
+package com.sample.tasks.feature.tasks.domain.model
 
 import java.time.Instant
 import java.time.LocalDate

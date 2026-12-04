@@ -21,9 +21,9 @@ import com.sample.tasks.core.presentation.mvi.MviViewModel
 import com.sample.tasks.core.presentation.text.UiText
 import com.sample.tasks.feature.auth.R
 import com.sample.tasks.feature.auth.domain.AuthRepository
-import com.sample.tasks.feature.auth.domain.SignInUseCase
-import com.sample.tasks.feature.auth.domain.SignInValidation
-import com.sample.tasks.feature.auth.domain.ValidateSignInUseCase
+import com.sample.tasks.feature.auth.domain.model.SignInValidation
+import com.sample.tasks.feature.auth.domain.usecase.SignInUseCase
+import com.sample.tasks.feature.auth.domain.usecase.ValidateSignInUseCase
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine

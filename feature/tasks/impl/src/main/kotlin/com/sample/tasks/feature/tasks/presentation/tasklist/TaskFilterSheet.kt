@@ -25,11 +25,11 @@ import com.sample.tasks.core.presentation.component.AppButton
 import com.sample.tasks.core.presentation.theme.AppTheme
 import com.sample.tasks.core.presentation.theme.Spacing
 import com.sample.tasks.feature.tasks.R
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.CategoryColor
-import com.sample.tasks.feature.tasks.domain.Priority
-import com.sample.tasks.feature.tasks.domain.StatusFilter
-import com.sample.tasks.feature.tasks.domain.TaskFilter
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.CategoryColor
+import com.sample.tasks.feature.tasks.domain.model.Priority
+import com.sample.tasks.feature.tasks.domain.model.StatusFilter
+import com.sample.tasks.feature.tasks.domain.model.TaskFilter
 import com.sample.tasks.feature.tasks.presentation.component.CategoryDot
 import com.sample.tasks.feature.tasks.presentation.component.labelRes
 import kotlinx.coroutines.launch

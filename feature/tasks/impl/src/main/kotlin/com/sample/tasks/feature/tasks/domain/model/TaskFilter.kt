@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.tasks.domain
+package com.sample.tasks.feature.tasks.domain.model
 
 data class TaskFilter(
     val status: StatusFilter = StatusFilter.ALL,

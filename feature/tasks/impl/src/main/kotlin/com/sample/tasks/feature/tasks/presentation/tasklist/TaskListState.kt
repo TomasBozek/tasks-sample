@@ -2,9 +2,9 @@ package com.sample.tasks.feature.tasks.presentation.tasklist
 
 import androidx.compose.foundation.text.input.TextFieldState
 import com.sample.tasks.core.presentation.text.UiText
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.TaskFilter
-import com.sample.tasks.feature.tasks.domain.TaskSort
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.TaskFilter
+import com.sample.tasks.feature.tasks.domain.model.TaskSort
 import com.sample.tasks.feature.tasks.presentation.component.TaskItem
 
 data class TaskListState(

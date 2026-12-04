@@ -2,8 +2,8 @@ package com.sample.tasks.feature.example.data
 
 import com.sample.tasks.core.domain.result.DataResult
 import com.sample.tasks.core.domain.result.resultOf
-import com.sample.tasks.feature.example.domain.ExampleItem
 import com.sample.tasks.feature.example.domain.ExampleRepository
+import com.sample.tasks.feature.example.domain.model.ExampleItem
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import java.util.UUID

@@ -1,10 +1,10 @@
 package com.sample.tasks.feature.tasks
 
 import com.sample.tasks.core.domain.result.DataResult
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.SyncState
-import com.sample.tasks.feature.tasks.domain.Task
 import com.sample.tasks.feature.tasks.domain.TaskRepository
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.SyncState
+import com.sample.tasks.feature.tasks.domain.model.Task
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.map

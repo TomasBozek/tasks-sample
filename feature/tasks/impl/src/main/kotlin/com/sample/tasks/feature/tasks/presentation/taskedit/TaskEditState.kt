@@ -3,8 +3,8 @@ package com.sample.tasks.feature.tasks.presentation.taskedit
 import androidx.compose.foundation.text.input.TextFieldState
 import com.sample.tasks.core.presentation.text.UiText
 import com.sample.tasks.feature.settings.api.RemoteConfig
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.Priority
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.Priority
 import java.time.LocalDate
 
 data class TaskEditState(

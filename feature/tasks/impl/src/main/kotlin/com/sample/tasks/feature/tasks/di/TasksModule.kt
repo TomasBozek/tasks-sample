@@ -16,12 +16,12 @@ import com.sample.tasks.feature.tasks.data.remote.RetrofitTaskRemoteDataSource
 import com.sample.tasks.feature.tasks.data.remote.TaskApi
 import com.sample.tasks.feature.tasks.data.sync.SyncTasksWorker
 import com.sample.tasks.feature.tasks.data.sync.WorkManagerTaskSyncScheduler
-import com.sample.tasks.feature.tasks.domain.FilterTasksUseCase
-import com.sample.tasks.feature.tasks.domain.SaveTaskUseCase
-import com.sample.tasks.feature.tasks.domain.SetTaskCompletedUseCase
 import com.sample.tasks.feature.tasks.domain.TaskRepository
 import com.sample.tasks.feature.tasks.domain.TaskSyncScheduler
-import com.sample.tasks.feature.tasks.domain.ValidateTaskTitleUseCase
+import com.sample.tasks.feature.tasks.domain.usecase.FilterTasksUseCase
+import com.sample.tasks.feature.tasks.domain.usecase.SaveTaskUseCase
+import com.sample.tasks.feature.tasks.domain.usecase.SetTaskCompletedUseCase
+import com.sample.tasks.feature.tasks.domain.usecase.ValidateTaskTitleUseCase
 import com.sample.tasks.feature.tasks.presentation.categorydetail.CategoryDetailViewModel
 import com.sample.tasks.feature.tasks.presentation.categorydetail.categoryDetailEntry
 import com.sample.tasks.feature.tasks.presentation.categorylist.CategoryListViewModel

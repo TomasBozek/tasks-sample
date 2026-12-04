@@ -1,5 +1,9 @@
-package com.sample.tasks.feature.tasks.domain
+package com.sample.tasks.feature.tasks.domain.usecase
 
+import com.sample.tasks.feature.tasks.domain.model.Priority
+import com.sample.tasks.feature.tasks.domain.model.StatusFilter
+import com.sample.tasks.feature.tasks.domain.model.TaskFilter
+import com.sample.tasks.feature.tasks.domain.model.TaskSort
 import com.sample.tasks.feature.tasks.testTask
 import org.junit.Assert.assertEquals
 import org.junit.Test

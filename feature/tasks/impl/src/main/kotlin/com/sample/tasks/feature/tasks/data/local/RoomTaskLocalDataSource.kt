@@ -9,8 +9,8 @@ import com.sample.tasks.feature.tasks.data.toDomain
 import com.sample.tasks.feature.tasks.data.toEntity
 import com.sample.tasks.feature.tasks.data.toPendingChange
 import com.sample.tasks.feature.tasks.data.toSyncedEntity
-import com.sample.tasks.feature.tasks.domain.Category
-import com.sample.tasks.feature.tasks.domain.Task
+import com.sample.tasks.feature.tasks.domain.model.Category
+import com.sample.tasks.feature.tasks.domain.model.Task
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 

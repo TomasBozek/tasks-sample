@@ -22,6 +22,7 @@ kotlin="kotlin/com/sample/tasks/feature"
 dirs="
 $from/api/src/main/$kotlin/example/api:$to/api/src/main/$kotlin/$feature/api
 $from/impl/src/main/$kotlin/example/domain:$to/impl/src/main/$kotlin/$feature/domain
+$from/impl/src/main/$kotlin/example/domain/model:$to/impl/src/main/$kotlin/$feature/domain/model
 $from/impl/src/main/$kotlin/example/data:$to/impl/src/main/$kotlin/$feature/data
 $from/impl/src/main/$kotlin/example/data/local:$to/impl/src/main/$kotlin/$feature/data/local
 $from/impl/src/main/$kotlin/example/presentation/example:$to/impl/src/main/$kotlin/$feature/presentation/$package
