@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_title_list">Tasks</string>
+    <string name="tasks_title_categories">Categories</string>
+    <string name="tasks_title_detail">Task</string>
+    <string name="tasks_title_new">New task</string>
+    <string name="tasks_title_edit">Edit task</string>
+    <string name="tasks_message_empty">No tasks yet</string>
+    <string name="tasks_message_no_results">No tasks match your search or filter.</string>
+    <string name="tasks_message_no_categories">No categories</string>
+    <string name="tasks_message_category_empty">No tasks in this category</string>
+    <string name="tasks_message_category_not_found">This category no longer exists.</string>
+    <string name="tasks_message_task_not_found">This task no longer exists.</string>
+    <string name="tasks_message_offline">You are offline. Changes will be uploaded later.</string>
+    <string name="tasks_message_changed_elsewhere">This task was changed on another device. The newer version is shown.</string>
+    <string name="tasks_button_add">Add task</string>
+    <string name="tasks_button_sort">Sort</string>
+    <string name="tasks_button_filter">Filter</string>
+    <string name="tasks_button_clear_filter">Clear filter</string>
+    <string name="tasks_button_done">Done</string>
+    <string name="tasks_button_edit">Edit</string>
+    <string name="tasks_button_more">More options</string>
+    <string name="tasks_button_delete">Delete</string>
+    <string name="tasks_button_save">Save</string>
+    <string name="tasks_button_discard">Discard</string>
+    <string name="tasks_button_keep_editing">Keep editing</string>
+    <string name="tasks_button_clear_due_date">Remove due date</string>
+    <string name="tasks_dialog_delete_title">Delete task?</string>
+    <string name="tasks_dialog_delete_text">The task will be deleted on all your devices.</string>
+    <string name="tasks_dialog_discard_title">Discard changes?</string>
+    <string name="tasks_label_search">Search tasks</string>
+    <string name="tasks_label_title">Title</string>
+    <string name="tasks_label_title_length">%1$d / %2$d</string>
+    <string name="tasks_label_note">Note</string>
+    <string name="tasks_label_category">Category</string>
+    <string name="tasks_label_priority">Priority</string>
+    <string name="tasks_label_due_date">Due date</string>
+    <string name="tasks_label_completed">Completed</string>
+    <string name="tasks_label_completed_task">Completed: %1$s</string>
+    <string name="tasks_label_last_changed">Last changed</string>
+    <string name="tasks_label_sync">Sync</string>
+    <string name="tasks_label_status">Status</string>
+    <string name="tasks_value_no_category">None</string>
+    <string name="tasks_value_no_due_date">None</string>
+    <string name="tasks_priority_low">Low</string>
+    <string name="tasks_priority_normal">Normal</string>
+    <string name="tasks_priority_high">High</string>
+    <string name="tasks_sort_due_date">Due date</string>
+    <string name="tasks_sort_priority">Priority</string>
+    <string name="tasks_sort_title">Title</string>
+    <string name="tasks_sort_recently_changed">Recently changed</string>
+    <string name="tasks_status_all">All</string>
+    <string name="tasks_status_open">Open</string>
+    <string name="tasks_status_completed">Completed</string>
+    <string name="tasks_sync_synced">Synced</string>
+    <string name="tasks_sync_pending">Waiting for upload</string>
+    <string name="tasks_sync_failed">Upload failed</string>
+    <string name="tasks_error_title_empty">Enter a title.</string>
+    <plurals name="tasks_error_title_too_long">
+        <item quantity="one">The title can have at most %1$d character.</item>
+        <item quantity="other">The title can have at most %1$d characters.</item>
+    </plurals>
+    <plurals name="tasks_label_open_count">
+        <item quantity="one">%1$d open task</item>
+        <item quantity="other">%1$d open tasks</item>
+    </plurals>
+    <plurals name="tasks_label_completed_count">
+        <item quantity="one">%1$d completed</item>
+        <item quantity="other">%1$d completed</item>
+    </plurals>
+</resources>

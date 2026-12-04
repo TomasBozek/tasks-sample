@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The primary colour of the light scheme in :core:presentation. -->
+    <color name="launcher_background">#0061A3</color>
+</resources>

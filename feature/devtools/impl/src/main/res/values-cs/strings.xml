@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="devtools_title_devtools">Nástroje pro vývojáře</string>
+    <string name="devtools_text_intro">Aplikace komunikuje se simulovaným serverem. Nastavte jeho chování a vyzkoušejte načítání, offline a chybové stavy.</string>
+    <string name="devtools_section_latency">Zpoždění</string>
+    <string name="devtools_section_failure">Chyba</string>
+    <string name="devtools_latency_none">Žádné</string>
+    <string name="devtools_failure_none">Žádná, server funguje</string>
+    <string name="devtools_failure_no_connection">Bez připojení</string>
+    <string name="devtools_failure_server_error">Chyba serveru (500)</string>
+    <string name="devtools_failure_session_expired">Vypršelé přihlášení (401)</string>
+</resources>

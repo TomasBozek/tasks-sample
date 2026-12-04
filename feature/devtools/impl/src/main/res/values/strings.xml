@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="devtools_title_devtools">Developer tools</string>
+    <string name="devtools_text_intro">The app talks to a simulated server. Choose how it behaves to try loading, offline and error states.</string>
+    <string name="devtools_section_latency">Latency</string>
+    <string name="devtools_section_failure">Failure</string>
+    <string name="devtools_latency_none">None</string>
+    <string name="devtools_latency_short" translatable="false">500 ms</string>
+    <string name="devtools_latency_long" translatable="false">2 s</string>
+    <string name="devtools_failure_none">None, the server works</string>
+    <string name="devtools_failure_no_connection">No connection</string>
+    <string name="devtools_failure_server_error">Server error (500)</string>
+    <string name="devtools_failure_session_expired">Session expired (401)</string>
+</resources>

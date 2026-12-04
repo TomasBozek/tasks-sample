@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="example_title_list">Příklad</string>
+    <string name="example_message_empty">Zatím žádné položky</string>
+    <string name="example_button_add">Přidat položku</string>
+    <string name="example_message_added">Položka přidána</string>
+    <string name="example_label_item">Položka %1$d</string>
+</resources>

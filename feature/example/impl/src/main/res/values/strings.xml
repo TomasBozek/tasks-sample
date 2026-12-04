@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="example_title_list">Example</string>
+    <string name="example_message_empty">No items yet</string>
+    <string name="example_button_add">Add item</string>
+    <string name="example_message_added">Item added</string>
+    <string name="example_label_item">Item %1$d</string>
+</resources>

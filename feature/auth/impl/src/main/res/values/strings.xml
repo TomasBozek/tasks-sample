@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_title_onboarding_offline">Your tasks, everywhere</string>
+    <string name="auth_text_onboarding_offline">Add and edit tasks even without a connection.</string>
+    <string name="auth_title_onboarding_organise">Stay organised</string>
+    <string name="auth_text_onboarding_organise">Sort tasks by category, priority and due date.</string>
+    <string name="auth_title_onboarding_sync">Always in sync</string>
+    <string name="auth_text_onboarding_sync">Changes are uploaded as soon as you are back online.</string>
+    <string name="auth_button_skip">Skip</string>
+    <string name="auth_button_next">Next</string>
+    <string name="auth_button_get_started">Get started</string>
+    <string name="auth_title_sign_in">Sign in</string>
+    <string name="auth_label_email">E-mail</string>
+    <string name="auth_label_password">Password</string>
+    <string name="auth_button_sign_in">Sign in</string>
+    <string name="auth_text_demo_account">Demo account: demo@tasks.example, password tasks1234</string>
+    <string name="auth_error_invalid_email">Enter a valid e-mail address.</string>
+    <string name="auth_error_wrong_credentials">Wrong e-mail or password.</string>
+    <plurals name="auth_error_short_password">
+        <item quantity="one">The password must have at least %1$d character.</item>
+        <item quantity="other">The password must have at least %1$d characters.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+package com.sample.tasks.feature.auth.data
+
+import com.sample.tasks.feature.auth.api.Session
+
+fun SignInResponseDto.toStoredSession(): StoredSession = StoredSession(email = email, token = token)
+
+fun StoredSession.toDomain(): Session = Session(email = email)

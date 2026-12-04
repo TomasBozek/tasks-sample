@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_title_onboarding_offline">Vaše úkoly všude</string>
+    <string name="auth_text_onboarding_offline">Přidávejte a upravujte úkoly i bez připojení.</string>
+    <string name="auth_title_onboarding_organise">Mějte přehled</string>
+    <string name="auth_text_onboarding_organise">Řaďte úkoly podle kategorie, priority a termínu.</string>
+    <string name="auth_title_onboarding_sync">Vždy synchronizováno</string>
+    <string name="auth_text_onboarding_sync">Změny se odešlou, jakmile budete znovu online.</string>
+    <string name="auth_button_skip">Přeskočit</string>
+    <string name="auth_button_next">Další</string>
+    <string name="auth_button_get_started">Začít</string>
+    <string name="auth_title_sign_in">Přihlášení</string>
+    <string name="auth_label_email">E-mail</string>
+    <string name="auth_label_password">Heslo</string>
+    <string name="auth_button_sign_in">Přihlásit se</string>
+    <string name="auth_text_demo_account">Ukázkový účet: demo@tasks.example, heslo tasks1234</string>
+    <string name="auth_error_invalid_email">Zadejte platnou e-mailovou adresu.</string>
+    <string name="auth_error_wrong_credentials">Nesprávný e-mail nebo heslo.</string>
+    <plurals name="auth_error_short_password">
+        <item quantity="one">Heslo musí mít alespoň %1$d znak.</item>
+        <item quantity="few">Heslo musí mít alespoň %1$d znaky.</item>
+        <item quantity="many">Heslo musí mít alespoň %1$d znaku.</item>
+        <item quantity="other">Heslo musí mít alespoň %1$d znaků.</item>
+    </plurals>
+</resources>

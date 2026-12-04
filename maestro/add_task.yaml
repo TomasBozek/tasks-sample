@@ -1,0 +1,21 @@
+appId: com.sample.tasks
+---
+- clearState
+- launchApp
+- tapOn: "Skip"
+- tapOn: "E-mail"
+- inputText: "demo@tasks.example"
+- tapOn: "Password"
+- inputText: "tasks1234"
+- pressKey: Enter
+- extendedWaitUntil:
+    visible: "Buy groceries"
+    timeout: 10000
+- tapOn: "Add task"
+- tapOn: "Title"
+- inputText: "Water the plants"
+- tapOn: "Save"
+- tapOn: "Water the plants"
+- extendedWaitUntil:
+    visible: "Synced"
+    timeout: 15000

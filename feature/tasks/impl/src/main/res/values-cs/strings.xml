@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_title_list">Úkoly</string>
+    <string name="tasks_title_categories">Kategorie</string>
+    <string name="tasks_title_detail">Úkol</string>
+    <string name="tasks_title_new">Nový úkol</string>
+    <string name="tasks_title_edit">Upravit úkol</string>
+    <string name="tasks_message_empty">Zatím žádné úkoly</string>
+    <string name="tasks_message_no_results">Hledání ani filtru neodpovídá žádný úkol.</string>
+    <string name="tasks_message_no_categories">Žádné kategorie</string>
+    <string name="tasks_message_category_empty">V této kategorii nejsou žádné úkoly</string>
+    <string name="tasks_message_category_not_found">Tato kategorie už neexistuje.</string>
+    <string name="tasks_message_task_not_found">Tento úkol už neexistuje.</string>
+    <string name="tasks_message_offline">Jste offline. Změny se odešlou později.</string>
+    <string name="tasks_message_changed_elsewhere">Úkol byl změněn na jiném zařízení. Zobrazuje se novější verze.</string>
+    <string name="tasks_button_add">Přidat úkol</string>
+    <string name="tasks_button_sort">Řadit</string>
+    <string name="tasks_button_filter">Filtr</string>
+    <string name="tasks_button_clear_filter">Zrušit filtr</string>
+    <string name="tasks_button_done">Hotovo</string>
+    <string name="tasks_button_edit">Upravit</string>
+    <string name="tasks_button_more">Další možnosti</string>
+    <string name="tasks_button_delete">Smazat</string>
+    <string name="tasks_button_save">Uložit</string>
+    <string name="tasks_button_discard">Zahodit</string>
+    <string name="tasks_button_keep_editing">Pokračovat v úpravách</string>
+    <string name="tasks_button_clear_due_date">Odebrat termín</string>
+    <string name="tasks_dialog_delete_title">Smazat úkol?</string>
+    <string name="tasks_dialog_delete_text">Úkol bude smazán na všech vašich zařízeních.</string>
+    <string name="tasks_dialog_discard_title">Zahodit změny?</string>
+    <string name="tasks_label_search">Hledat úkoly</string>
+    <string name="tasks_label_title">Název</string>
+    <string name="tasks_label_title_length">%1$d / %2$d</string>
+    <string name="tasks_label_note">Poznámka</string>
+    <string name="tasks_label_category">Kategorie</string>
+    <string name="tasks_label_priority">Priorita</string>
+    <string name="tasks_label_due_date">Termín</string>
+    <string name="tasks_label_completed">Hotovo</string>
+    <string name="tasks_label_completed_task">Hotovo: %1$s</string>
+    <string name="tasks_label_last_changed">Naposledy změněno</string>
+    <string name="tasks_label_sync">Synchronizace</string>
+    <string name="tasks_label_status">Stav</string>
+    <string name="tasks_value_no_category">Žádná</string>
+    <string name="tasks_value_no_due_date">Žádný</string>
+    <string name="tasks_priority_low">Nízká</string>
+    <string name="tasks_priority_normal">Běžná</string>
+    <string name="tasks_priority_high">Vysoká</string>
+    <string name="tasks_sort_due_date">Termín</string>
+    <string name="tasks_sort_priority">Priorita</string>
+    <string name="tasks_sort_title">Název</string>
+    <string name="tasks_sort_recently_changed">Naposledy změněné</string>
+    <string name="tasks_status_all">Vše</string>
+    <string name="tasks_status_open">Otevřené</string>
+    <string name="tasks_status_completed">Hotové</string>
+    <string name="tasks_sync_synced">Synchronizováno</string>
+    <string name="tasks_sync_pending">Čeká na odeslání</string>
+    <string name="tasks_sync_failed">Odeslání selhalo</string>
+    <string name="tasks_error_title_empty">Zadejte název.</string>
+    <plurals name="tasks_error_title_too_long">
+        <item quantity="one">Název může mít nejvýše %1$d znak.</item>
+        <item quantity="few">Název může mít nejvýše %1$d znaky.</item>
+        <item quantity="many">Název může mít nejvýše %1$d znaku.</item>
+        <item quantity="other">Název může mít nejvýše %1$d znaků.</item>
+    </plurals>
+    <plurals name="tasks_label_open_count">
+        <item quantity="one">%1$d otevřený úkol</item>
+        <item quantity="few">%1$d otevřené úkoly</item>
+        <item quantity="many">%1$d otevřeného úkolu</item>
+        <item quantity="other">%1$d otevřených úkolů</item>
+    </plurals>
+    <plurals name="tasks_label_completed_count">
+        <item quantity="one">%1$d hotový</item>
+        <item quantity="few">%1$d hotové</item>
+        <item quantity="many">%1$d hotového</item>
+        <item quantity="other">%1$d hotových</item>
+    </plurals>
+</resources>

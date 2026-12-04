@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_error_no_connection">No connection. Check your internet and try again.</string>
+    <string name="common_error_server">The server is not responding. Try again later.</string>
+    <string name="common_error_session_expired">Your session has expired. Sign in again.</string>
+    <string name="common_error_not_found">This item no longer exists.</string>
+    <string name="common_error_conflict">This item was changed elsewhere. The newer version is shown.</string>
+    <string name="common_error_unexpected">Something went wrong. Try again.</string>
+    <string name="common_button_retry">Try again</string>
+    <string name="common_button_back">Back</string>
+    <string name="common_button_cancel">Cancel</string>
+    <string name="common_button_ok">OK</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label_tasks">Úkoly</string>
+    <string name="app_label_categories">Kategorie</string>
+    <string name="app_label_settings">Nastavení</string>
+</resources>

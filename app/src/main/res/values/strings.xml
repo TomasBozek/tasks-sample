@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Tasks</string>
+    <string name="app_label_tasks">Tasks</string>
+    <string name="app_label_categories">Categories</string>
+    <string name="app_label_settings">Settings</string>
+</resources>

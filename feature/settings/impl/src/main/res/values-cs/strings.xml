@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title_settings">Nastavení</string>
+    <string name="settings_title_appearance">Vzhled</string>
+    <string name="settings_title_about">O aplikaci</string>
+    <string name="settings_label_devtools">Nástroje pro vývojáře</string>
+    <string name="settings_label_account">Účet</string>
+    <string name="settings_label_version">Verze</string>
+    <string name="settings_label_support">Podpora</string>
+    <string name="settings_message_cannot_open_link">Tento odkaz nelze otevřít v žádné aplikaci.</string>
+    <string name="settings_button_sign_out">Odhlásit se</string>
+    <string name="settings_dialog_sign_out_title">Odhlásit se?</string>
+    <string name="settings_dialog_sign_out_text">Některé změny ještě nebyly odeslány. Po odhlášení o ně přijdete.</string>
+    <string name="settings_section_theme">Motiv</string>
+    <string name="settings_section_language">Jazyk</string>
+    <string name="settings_theme_system">Podle systému</string>
+    <string name="settings_theme_light">Světlý</string>
+    <string name="settings_theme_dark">Tmavý</string>
+    <string name="settings_language_system">Podle systému</string>
+</resources>
