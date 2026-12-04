@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.auth.data
+package com.sample.tasks.feature.auth.data.local
 
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
@@ -6,6 +6,9 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import com.sample.tasks.core.domain.dispatcher.DispatcherProvider
 import com.sample.tasks.core.domain.error.InternalErrorException
+import com.sample.tasks.feature.auth.data.SessionLocalDataSource
+import com.sample.tasks.feature.auth.data.StoredSession
+import com.sample.tasks.feature.auth.data.toStoredSession
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow

@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.auth.data
+package com.sample.tasks.feature.auth.data.local
 
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties

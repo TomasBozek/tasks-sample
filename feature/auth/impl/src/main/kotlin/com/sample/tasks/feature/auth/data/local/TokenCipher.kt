@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.auth.data
+package com.sample.tasks.feature.auth.data.local
 
 interface TokenCipher {
     fun encrypt(plainText: String): EncryptedValue

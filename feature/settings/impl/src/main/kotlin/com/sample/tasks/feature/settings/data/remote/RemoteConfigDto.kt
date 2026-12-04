@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.settings.data
+package com.sample.tasks.feature.settings.data.remote
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

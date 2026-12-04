@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.settings.data
+package com.sample.tasks.feature.settings.data.local
 
 import com.sample.tasks.feature.settings.api.ThemeMode
 import kotlinx.serialization.SerialName

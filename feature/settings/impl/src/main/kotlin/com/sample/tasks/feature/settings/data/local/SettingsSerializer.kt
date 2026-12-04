@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.settings.data
+package com.sample.tasks.feature.settings.data.local
 
 import androidx.datastore.core.CorruptionException
 import androidx.datastore.core.Serializer

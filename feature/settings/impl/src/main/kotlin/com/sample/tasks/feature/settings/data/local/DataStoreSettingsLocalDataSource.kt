@@ -1,9 +1,11 @@
-package com.sample.tasks.feature.settings.data
+package com.sample.tasks.feature.settings.data.local
 
 import androidx.datastore.core.DataStore
 import com.sample.tasks.core.domain.error.InternalErrorException
 import com.sample.tasks.feature.settings.api.Settings
 import com.sample.tasks.feature.settings.api.ThemeMode
+import com.sample.tasks.feature.settings.data.SettingsLocalDataSource
+import com.sample.tasks.feature.settings.data.toDomain
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import java.io.IOException

@@ -58,7 +58,7 @@ happens when the session ends.
 | Background sync | [`SyncTasksWorker`](feature/tasks/impl/src/main/kotlin/com/sample/tasks/feature/tasks/data/sync/SyncTasksWorker.kt) |
 | The presentation pattern | [`MviViewModel`](core/presentation/src/main/kotlin/com/sample/tasks/core/presentation/mvi/MviViewModel.kt), [`TaskListViewModel`](feature/tasks/impl/src/main/kotlin/com/sample/tasks/feature/tasks/presentation/tasklist/TaskListViewModel.kt) |
 | Tabs and back stacks | [`Navigator`](core/presentation/src/main/kotlin/com/sample/tasks/core/presentation/navigation/Navigator.kt), [`TasksApp`](app/src/main/kotlin/com/sample/tasks/TasksApp.kt) |
-| Session token encryption | [`AndroidKeystoreTokenCipher`](feature/auth/impl/src/main/kotlin/com/sample/tasks/feature/auth/data/AndroidKeystoreTokenCipher.kt) |
+| Session token encryption | [`AndroidKeystoreTokenCipher`](feature/auth/impl/src/main/kotlin/com/sample/tasks/feature/auth/data/local/AndroidKeystoreTokenCipher.kt) |
 | HTTP errors to domain errors | [`safeApiCall`](core/network/src/main/kotlin/com/sample/tasks/core/network/SafeApiCall.kt), [`AuthInterceptor`](core/network/src/main/kotlin/com/sample/tasks/core/network/AuthInterceptor.kt) |
 | The simulated server | [`FakeBackendInterceptor`](fakebackend/src/main/kotlin/com/sample/tasks/fakebackend/FakeBackendInterceptor.kt) |
 

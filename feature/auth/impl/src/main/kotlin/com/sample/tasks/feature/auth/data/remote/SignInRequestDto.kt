@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.auth.data
+package com.sample.tasks.feature.auth.data.remote
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

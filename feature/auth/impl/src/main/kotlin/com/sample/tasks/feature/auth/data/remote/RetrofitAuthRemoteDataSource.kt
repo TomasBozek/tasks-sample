@@ -1,6 +1,9 @@
-package com.sample.tasks.feature.auth.data
+package com.sample.tasks.feature.auth.data.remote
 
 import com.sample.tasks.core.network.safeApiCall
+import com.sample.tasks.feature.auth.data.AuthRemoteDataSource
+import com.sample.tasks.feature.auth.data.StoredSession
+import com.sample.tasks.feature.auth.data.toStoredSession
 
 class RetrofitAuthRemoteDataSource(private val authApi: AuthApi) : AuthRemoteDataSource {
 

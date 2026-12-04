@@ -56,7 +56,7 @@ offline a chyby a co se stane, když přihlášení vyprší.
 | Synchronizace na pozadí | [`SyncTasksWorker`](feature/tasks/impl/src/main/kotlin/com/sample/tasks/feature/tasks/data/sync/SyncTasksWorker.kt) |
 | Prezentační vzor | [`MviViewModel`](core/presentation/src/main/kotlin/com/sample/tasks/core/presentation/mvi/MviViewModel.kt), [`TaskListViewModel`](feature/tasks/impl/src/main/kotlin/com/sample/tasks/feature/tasks/presentation/tasklist/TaskListViewModel.kt) |
 | Záložky a back stacky | [`Navigator`](core/presentation/src/main/kotlin/com/sample/tasks/core/presentation/navigation/Navigator.kt), [`TasksApp`](app/src/main/kotlin/com/sample/tasks/TasksApp.kt) |
-| Šifrování tokenu relace | [`AndroidKeystoreTokenCipher`](feature/auth/impl/src/main/kotlin/com/sample/tasks/feature/auth/data/AndroidKeystoreTokenCipher.kt) |
+| Šifrování tokenu relace | [`AndroidKeystoreTokenCipher`](feature/auth/impl/src/main/kotlin/com/sample/tasks/feature/auth/data/local/AndroidKeystoreTokenCipher.kt) |
 | Převod HTTP chyb na doménové | [`safeApiCall`](core/network/src/main/kotlin/com/sample/tasks/core/network/SafeApiCall.kt), [`AuthInterceptor`](core/network/src/main/kotlin/com/sample/tasks/core/network/AuthInterceptor.kt) |
 | Simulovaný server | [`FakeBackendInterceptor`](fakebackend/src/main/kotlin/com/sample/tasks/fakebackend/FakeBackendInterceptor.kt) |
 

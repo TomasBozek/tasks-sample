@@ -3,7 +3,7 @@ package com.sample.tasks.feature.example.di
 import com.sample.tasks.core.presentation.navigation.EntryProviderInstaller
 import com.sample.tasks.feature.example.data.ExampleLocalDataSource
 import com.sample.tasks.feature.example.data.ExampleRepositoryImpl
-import com.sample.tasks.feature.example.data.InMemoryExampleLocalDataSource
+import com.sample.tasks.feature.example.data.local.InMemoryExampleLocalDataSource
 import com.sample.tasks.feature.example.domain.ExampleRepository
 import com.sample.tasks.feature.example.presentation.example.ExampleViewModel
 import com.sample.tasks.feature.example.presentation.example.exampleEntry

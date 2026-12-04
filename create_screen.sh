@@ -23,6 +23,7 @@ dirs="
 $from/api/src/main/$kotlin/example/api:$to/api/src/main/$kotlin/$feature/api
 $from/impl/src/main/$kotlin/example/domain:$to/impl/src/main/$kotlin/$feature/domain
 $from/impl/src/main/$kotlin/example/data:$to/impl/src/main/$kotlin/$feature/data
+$from/impl/src/main/$kotlin/example/data/local:$to/impl/src/main/$kotlin/$feature/data/local
 $from/impl/src/main/$kotlin/example/presentation/example:$to/impl/src/main/$kotlin/$feature/presentation/$package
 $from/impl/src/test/$kotlin/example:$to/impl/src/test/$kotlin/$feature
 $from/impl/src/test/$kotlin/example/presentation/example:$to/impl/src/test/$kotlin/$feature/presentation/$package

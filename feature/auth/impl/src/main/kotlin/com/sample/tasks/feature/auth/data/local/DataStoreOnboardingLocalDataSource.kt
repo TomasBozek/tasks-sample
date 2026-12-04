@@ -1,10 +1,11 @@
-package com.sample.tasks.feature.auth.data
+package com.sample.tasks.feature.auth.data.local
 
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import com.sample.tasks.core.domain.error.InternalErrorException
+import com.sample.tasks.feature.auth.data.OnboardingLocalDataSource
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import java.io.IOException

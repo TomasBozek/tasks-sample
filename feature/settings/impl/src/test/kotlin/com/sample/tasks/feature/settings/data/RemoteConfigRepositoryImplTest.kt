@@ -3,6 +3,7 @@ package com.sample.tasks.feature.settings.data
 import app.cash.turbine.test
 import com.sample.tasks.core.domain.error.NoConnectionException
 import com.sample.tasks.feature.settings.api.RemoteConfig
+import com.sample.tasks.feature.settings.data.local.InMemoryRemoteConfigLocalDataSource
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals

@@ -1,5 +1,6 @@
-package com.sample.tasks.feature.example.data
+package com.sample.tasks.feature.example.data.local
 
+import com.sample.tasks.feature.example.data.ExampleLocalDataSource
 import com.sample.tasks.feature.example.domain.ExampleItem
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow

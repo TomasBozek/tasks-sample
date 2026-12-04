@@ -1,5 +1,7 @@
-package com.sample.tasks.feature.settings.data
+package com.sample.tasks.feature.settings.data.local
 
+import com.sample.tasks.feature.settings.data.CachedRemoteConfig
+import com.sample.tasks.feature.settings.data.RemoteConfigLocalDataSource
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 

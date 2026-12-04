@@ -1,4 +1,4 @@
-package com.sample.tasks.feature.auth.data
+package com.sample.tasks.feature.auth.data.remote
 
 import retrofit2.http.Body
 import retrofit2.http.POST
